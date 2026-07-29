@@ -1,0 +1,13 @@
+GIT COMMANDS --
+git init - initializes new repo
+git commit -m "message here" - make a commit with a message
+git push - pushes local commits to remote repo
+git status - shows current state of the repo
+git branch <name> - creates a new branch
+git switch <branch_name> - moves between branches
+git switch -c <name> - creates a new branch and automatically takes you there
+git log - shows commit history of the current branch
+git checkout - old switch
+git reset --hard commit-ID - hard reset to previous state
+git pull - fetches changes from remote repository
+
